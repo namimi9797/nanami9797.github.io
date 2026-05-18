@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>【編集可】ポートフォリオサイト</title>
+    <!-- CSSファイルを読み込んでいます -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ==========================================
+         ヘッダーセクション（画面の一番上にあるナビゲーション）
+         ========================================== -->
+    <header class="site-header">
+        <div class="header-container">
+            <!-- 【編集ポイント】ロゴやサイトの名前を自分のニックネーム等に変えてください -->
+            <a href="#" class="site-logo">Taro's Portfolio</a>
+            
+            <nav class="site-nav">
+                <ul>
+                    <li><a href="#about">自己紹介</a></li>
+                    <li><a href="#interests">興味関心</a></li>
+                    <li><a href="#skills">学んでいること</a></li>
+                    <li><a href="#projects">プロジェクト</a></li>
+                    <li><a href="#contact">連絡先</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- ==========================================
+             ① 自己紹介セクション (About Me)
+             ========================================== -->
+        <section id="about" class="section about-section">
+            <div class="container">
+                <!-- 画像がない場合でも、この丸いアバター風のプレースホルダーが名前の頭文字を表示します -->
+                <div class="avatar-placeholder">T</div>
+                
+                <!-- 【編集ポイント】あなたの名前（ニックネームやローマ字がおすすめ） -->
+                <h1 class="my-name">Taro Yamada</h1>
+                <!-- 【編集ポイント】あなたの所属（大学名や学部名など。出しすぎに注意） -->
+                <p class="my-title">〇〇大学 〇〇学部 2年</p>
+                
+                <!-- 【編集ポイント】簡単な一言挨拶や自己紹介文を書いてください -->
+                <p class="about-text">
+                    こんにちは！ご覧いただきありがとうございます。大学では情報系の分野を専攻しています。
+                    Webデザインやフロントエンド開発に興味があり、現在はHTMLやCSSの基礎を学んでいます。
+                    将来は、多くの人に使ってもらえる便利なWebサービスを作りたいです。
+                </p>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             ② 興味関心セクション (Interests)
+             ========================================== -->
+        <section id="interests" class="section bg-light">
+            <div class="container">
+                <h2 class="section-title">興味関心</h2>
+                <div class="grid-layout">
+                    <!-- 興味関心のカード 1 -->
+                    <div class="card">
+                        <!-- 【編集ポイント】興味のあることのタイトル -->
+                        <h3>Webデザイン</h3>
+                        <!-- 【編集ポイント】具体的な説明文 -->
+                        <p>シンプルで使いやすい、美しいユーザーインターフェース（UI）の設計に関心があります。</p>
+                    </div>
+                    <!-- 興味関心のカード 2 -->
+                    <div class="card">
+                        <h3>カメラ・写真</h3>
+                        <p>休日は趣味の一眼レフカメラを持って、街の風景や自然の写真を撮りに出かけています。</p>
+                    </div>
+                    <!-- 興味関心のカード 3 -->
+                    <div class="card">
+                        <h3>ガジェット</h3>
+                        <p>生産性を高めてくれる新しいツールや、効率化を助けるキーボードなどのデバイスが大好きです。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             ③ 学んでいることセクション (Skills / Learning)
+             ========================================== -->
+        <section id="skills" class="section">
+            <div class="container">
+                <h2 class="section-title">学んでいること</h2>
+                <div class="grid-layout">
+                    <!-- 学んでいることのカード 1 -->
+                    <div class="card border-top-accent">
+                        <h3>HTML / CSS</h3>
+                        <p>Webサイトの見た目を作る言語です。現在、このサイトを自作しながらレスポンシブ対応（スマホ対応）の技術を深く勉強しています。</p>
+                    </div>
+                    <!-- 学んでいることのカード 2 -->
+                    <div class="card border-top-accent">
+                        <h3>大学の講義（データ構造）</h3>
+                        <p>効率の良いプログラムを書くためのアルゴリズムや、データの管理方法（データ構造）について講義で学んでいます。</p>
+                    </div>
+                    <!-- 学んでいることのカード 3 -->
+                    <div class="card border-top-accent">
+                        <h3>英語（TOEIC）</h3>
+                        <p>最新の技術情報を海外の一次ソースから素早くキャッチアップできるよう、リーディングを中心に学習中です。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             ④ プロジェクトセクション (Projects)
+             ========================================== -->
+        <section id="projects" class="section bg-light">
+            <div class="container">
+                <h2 class="section-title">プロジェクト</h2>
+                <div class="grid-layout">
+                    <!-- プロジェクトのカード 1 -->
+                    <div class="card project-card">
+                        <h3>自己紹介ポートフォリオサイト</h3>
+                        <p>GitHub Pagesを使って世界に公開した、初めてのHTML/CSSによるオリジナルWebサイトプロジェクトです。</p>
+                        <!-- 【編集ポイント】リンク先（GitHubのURLなど）を変更してください -->
+                        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn">リポジトリを見る</a>
+                    </div>
+                    <!-- プロジェクトのカード 2 -->
+                    <div class="card project-card">
+                        <h3>Coming Soon...</h3>
+                        <p>これから大学の課題や自主制作で作ったアプリケーション、Webサービスなどをここに掲載していく予定です！</p>
+                        <!-- まだリンクがない場合は、ボタンの代わりにメッセージを置いておけます -->
+                        <span class="btn btn-disabled">準備中</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             ⑤ 連絡先セクション (Contact)
+             ========================================== -->
+        <section id="contact" class="section contact-section">
+            <div class="container">
+                <h2 class="section-title">連絡先</h2>
+                <p class="contact-lead">お気軽に下記のリンク、またはSNSよりご連絡ください。</p>
+                
+                <div class="contact-links">
+                    <!-- 【編集ポイント】ご自身のGitHubやSNSのアカウントURLに変更してください -->
+                    <!-- ※個人情報を守るため、電話番号や個人のメールアドレスの直接記載は避けています -->
+                    <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="contact-item">GitHub</a>
+                    <a href="https://x.com" target="_blank" rel="noopener noreferrer" class="contact-item">X (旧Twitter)</a>
+                    <a href="https://qiita.com" target="_blank" rel="noopener noreferrer" class="contact-item">Qiita / Zenn</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==========================================
+         フッターセクション（画面の一番下・著作権表記）
+         ========================================== -->
+    <footer class="site-footer">
+        <div class="container">
+            <!-- 【編集ポイント】西暦や名前を書き換えてください -->
+            <p>&copy; 2026 Taro Yamada. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
